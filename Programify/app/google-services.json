@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590540351092",
+    "project_id": "programify-8085d",
+    "storage_bucket": "programify-8085d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590540351092:android:3053238db662978e009321",
+        "android_client_info": {
+          "package_name": "np.com.rishavchudal.programify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAI6ryEjo7TJVCdNtQsN_hacO643rgbpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
